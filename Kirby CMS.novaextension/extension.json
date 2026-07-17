@@ -1,0 +1,16 @@
+{
+	"identifier": "com.scottboms.KirbyCMS",
+	"name": "Kirby CMS",
+	"organization": "Scott Boms",
+	"description": "Kirby CMS Completions.",
+	"version": "1.0",
+	"categories": ["completions"],
+
+	"repository": "https://github.com/scottboms/nova-kirby-cms",
+	"bugs": "https://github.com/scottboms/nova-kirby-cms/issues",
+
+	"entitlements": {
+		"process": true,
+		"filesystem": "readonly"
+	}
+}

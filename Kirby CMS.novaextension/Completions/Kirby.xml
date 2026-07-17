@@ -1,0 +1,2843 @@
+<?xml version='1.0' encoding='utf-8'?>
+<completions>
+  <!-- Generated from https://getkirby.com/docs/reference on 2026-07-16; do not edit by hand. -->
+  <provider name="kirby.helpers">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <expression>(?&lt;!-&gt;)(?&lt;!::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.helpers</set>
+  </provider>
+  <provider name="kirby.classes">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <expression>(?&lt;=\bnew\s)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.classes</set>
+  </provider>
+  <provider name="kirby.icons.yaml.plain">
+    <syntax>yaml</syntax>
+    <exclude-selector>comment</exclude-selector>
+    <trigger>-</trigger>
+    <expression>(?&lt;=\bicon: )[a-z0-9-]*</expression>
+    <set>kirby.icons</set>
+  </provider>
+  <provider name="kirby.icons.yaml.single-quoted">
+    <syntax>yaml</syntax>
+    <exclude-selector>comment</exclude-selector>
+    <trigger>-</trigger>
+    <expression>(?&lt;=\bicon: ')[a-z0-9-]*</expression>
+    <set>kirby.icons</set>
+  </provider>
+  <provider name="kirby.icons.yaml.double-quoted">
+    <syntax>yaml</syntax>
+    <exclude-selector>comment</exclude-selector>
+    <trigger>-</trigger>
+    <expression>(?&lt;=\bicon: ")[a-z0-9-]*</expression>
+    <set>kirby.icons</set>
+  </provider>
+  <provider name="kirby.instance.block">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$block-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.block</set>
+  </provider>
+  <provider name="kirby.instance.blocks">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$blocks-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.blocks</set>
+  </provider>
+  <provider name="kirby.instance.field">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$field-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.field</set>
+  </provider>
+  <provider name="kirby.instance.file">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$file-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.file</set>
+  </provider>
+  <provider name="kirby.instance.files">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$files-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.files</set>
+  </provider>
+  <provider name="kirby.instance.image">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$image-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.image</set>
+  </provider>
+  <provider name="kirby.instance.kirby">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$kirby-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.kirby</set>
+  </provider>
+  <provider name="kirby.instance.language">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$language-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.language</set>
+  </provider>
+  <provider name="kirby.instance.languages">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$languages-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.languages</set>
+  </provider>
+  <provider name="kirby.instance.layout">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$layout-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.layout</set>
+  </provider>
+  <provider name="kirby.instance.layouts">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$layouts-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.layouts</set>
+  </provider>
+  <provider name="kirby.instance.page">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$page-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.page</set>
+  </provider>
+  <provider name="kirby.instance.pages">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$pages-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.pages</set>
+  </provider>
+  <provider name="kirby.instance.pagination">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$pagination-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.pagination</set>
+  </provider>
+  <provider name="kirby.instance.qrCode">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$qrCode-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.qrCode</set>
+  </provider>
+  <provider name="kirby.instance.query">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$query-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.query</set>
+  </provider>
+  <provider name="kirby.instance.request">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$request-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.request</set>
+  </provider>
+  <provider name="kirby.instance.session">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$session-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.session</set>
+  </provider>
+  <provider name="kirby.instance.site">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$site-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.site</set>
+  </provider>
+  <provider name="kirby.instance.user">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$user-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.user</set>
+  </provider>
+  <provider name="kirby.instance.users">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>&gt;</trigger>
+    <expression>(?&lt;=\$users-&gt;)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.instance.users</set>
+  </provider>
+  <provider name="kirby.static.a">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bA::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.a</set>
+  </provider>
+  <provider name="kirby.static.block">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bBlock::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.block</set>
+  </provider>
+  <provider name="kirby.static.blocks">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bBlocks::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.blocks</set>
+  </provider>
+  <provider name="kirby.static.cookie">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bCookie::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.cookie</set>
+  </provider>
+  <provider name="kirby.static.data">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bData::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.data</set>
+  </provider>
+  <provider name="kirby.static.dir">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bDir::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.dir</set>
+  </provider>
+  <provider name="kirby.static.escape">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bEscape::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.escape</set>
+  </provider>
+  <provider name="kirby.static.f">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bF::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.f</set>
+  </provider>
+  <provider name="kirby.static.file">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bFile::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.file</set>
+  </provider>
+  <provider name="kirby.static.files">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bFiles::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.files</set>
+  </provider>
+  <provider name="kirby.static.header">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bHeader::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.header</set>
+  </provider>
+  <provider name="kirby.static.html">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bHtml::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.html</set>
+  </provider>
+  <provider name="kirby.static.i18n">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bI18n::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.i18n</set>
+  </provider>
+  <provider name="kirby.static.kirby">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bKirby::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.kirby</set>
+  </provider>
+  <provider name="kirby.static.language">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bLanguage::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.language</set>
+  </provider>
+  <provider name="kirby.static.languages">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bLanguages::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.languages</set>
+  </provider>
+  <provider name="kirby.static.layout">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bLayout::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.layout</set>
+  </provider>
+  <provider name="kirby.static.layouts">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bLayouts::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.layouts</set>
+  </provider>
+  <provider name="kirby.static.mime">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bMime::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.mime</set>
+  </provider>
+  <provider name="kirby.static.page">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bPage::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.page</set>
+  </provider>
+  <provider name="kirby.static.pages">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bPages::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.pages</set>
+  </provider>
+  <provider name="kirby.static.pagination">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bPagination::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.pagination</set>
+  </provider>
+  <provider name="kirby.static.query">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bQuery::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.query</set>
+  </provider>
+  <provider name="kirby.static.str">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bStr::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.str</set>
+  </provider>
+  <provider name="kirby.static.tpl">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bTpl::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.tpl</set>
+  </provider>
+  <provider name="kirby.static.url">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bUrl::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.url</set>
+  </provider>
+  <provider name="kirby.static.user">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bUser::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.user</set>
+  </provider>
+  <provider name="kirby.static.users">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bUsers::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.users</set>
+  </provider>
+  <provider name="kirby.static.v">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bV::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.v</set>
+  </provider>
+  <provider name="kirby.static.xml">
+    <syntax>php</syntax>
+    <syntax>php_only</syntax>
+    <exclude-selector>comment, string</exclude-selector>
+    <trigger>:</trigger>
+    <expression>(?&lt;=\bXml::)\b[A-Za-z_][A-Za-z0-9_]*</expression>
+    <set>kirby.static.xml</set>
+  </provider>
+  <set name="kirby.helpers" symbol="function">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="asset" />
+    <completion string="attr" />
+    <completion string="collection" />
+    <completion string="csrf" />
+    <completion string="css" />
+    <completion string="deprecated" />
+    <completion string="dump" />
+    <completion string="e" />
+    <completion string="esc" />
+    <completion string="get" />
+    <completion string="gist" />
+    <completion string="go" />
+    <completion string="h" />
+    <completion string="html" />
+    <completion string="image" />
+    <completion string="invalid" />
+    <completion string="js" />
+    <completion string="kirby" />
+    <completion string="kirbytag" />
+    <completion string="kirbytags" />
+    <completion string="kirbytext" />
+    <completion string="kirbytextinline" />
+    <completion string="load" />
+    <completion string="markdown" />
+    <completion string="option" />
+    <completion string="page" />
+    <completion string="pages" />
+    <completion string="param" />
+    <completion string="params" />
+    <completion string="qr" />
+    <completion string="r" />
+    <completion string="router" />
+    <completion string="site" />
+    <completion string="size" />
+    <completion string="smartypants" />
+    <completion string="snippet" />
+    <completion string="svg" />
+    <completion string="t" />
+    <completion string="tc" />
+    <completion string="tt" />
+    <completion string="u" />
+    <completion string="url" />
+    <completion string="video" />
+    <completion string="vimeo" />
+    <completion string="widont" />
+    <completion string="youtube" />
+  </set>
+  <set name="kirby.icons">
+    <completion string="accessibility" />
+    <completion string="account" />
+    <completion string="add" />
+    <completion string="ai" />
+    <completion string="alert" />
+    <completion string="anchor" />
+    <completion string="angle-down" />
+    <completion string="angle-dropdown" />
+    <completion string="angle-left" />
+    <completion string="angle-right" />
+    <completion string="angle-up" />
+    <completion string="archive" />
+    <completion string="asterisk" />
+    <completion string="attachment" />
+    <completion string="audio" />
+    <completion string="badge" />
+    <completion string="bars" />
+    <completion string="bell" />
+    <completion string="blank" />
+    <completion string="bluesky" />
+    <completion string="bold" />
+    <completion string="bolt" />
+    <completion string="book" />
+    <completion string="bookmark" />
+    <completion string="box" />
+    <completion string="brush" />
+    <completion string="bug" />
+    <completion string="calendar" />
+    <completion string="cancel" />
+    <completion string="cancel-small" />
+    <completion string="car" />
+    <completion string="cart" />
+    <completion string="chart" />
+    <completion string="chat" />
+    <completion string="check" />
+    <completion string="checklist" />
+    <completion string="circle" />
+    <completion string="circle-filled" />
+    <completion string="circle-half" />
+    <completion string="circle-nested" />
+    <completion string="clear" />
+    <completion string="clock" />
+    <completion string="cloud" />
+    <completion string="code" />
+    <completion string="cog" />
+    <completion string="collapse" />
+    <completion string="collapse-horizontal" />
+    <completion string="copy" />
+    <completion string="credit-card" />
+    <completion string="crop" />
+    <completion string="dashboard" />
+    <completion string="deselect-all" />
+    <completion string="discord" />
+    <completion string="discount" />
+    <completion string="display" />
+    <completion string="divider" />
+    <completion string="document" />
+    <completion string="dots" />
+    <completion string="download" />
+    <completion string="draft" />
+    <completion string="edit" />
+    <completion string="edit-line" />
+    <completion string="email" />
+    <completion string="expand" />
+    <completion string="expand-horizontal" />
+    <completion string="facebook" />
+    <completion string="file" />
+    <completion string="file-audio" />
+    <completion string="file-code" />
+    <completion string="file-document" />
+    <completion string="file-image" />
+    <completion string="file-spreadsheet" />
+    <completion string="file-text" />
+    <completion string="file-video" />
+    <completion string="file-word" />
+    <completion string="file-zip" />
+    <completion string="filter" />
+    <completion string="flag" />
+    <completion string="folder" />
+    <completion string="folder-structure" />
+    <completion string="food" />
+    <completion string="git-branch" />
+    <completion string="github" />
+    <completion string="globe" />
+    <completion string="google" />
+    <completion string="grid" />
+    <completion string="grid-bottom" />
+    <completion string="grid-bottom-left" />
+    <completion string="grid-bottom-right" />
+    <completion string="grid-full" />
+    <completion string="grid-left" />
+    <completion string="grid-right" />
+    <completion string="grid-top" />
+    <completion string="grid-top-left" />
+    <completion string="grid-top-right" />
+    <completion string="h1" />
+    <completion string="h2" />
+    <completion string="h3" />
+    <completion string="h4" />
+    <completion string="h5" />
+    <completion string="h6" />
+    <completion string="headline" />
+    <completion string="heart" />
+    <completion string="heart-filled" />
+    <completion string="hidden" />
+    <completion string="home" />
+    <completion string="image" />
+    <completion string="images" />
+    <completion string="import" />
+    <completion string="info" />
+    <completion string="info-card" />
+    <completion string="instagram" />
+    <completion string="italic" />
+    <completion string="key" />
+    <completion string="kirby" />
+    <completion string="lab" />
+    <completion string="layers" />
+    <completion string="layout-bottom" />
+    <completion string="layout-columns" />
+    <completion string="layout-left" />
+    <completion string="layout-right" />
+    <completion string="layout-top" />
+    <completion string="linkedin" />
+    <completion string="list-bullet" />
+    <completion string="list-numbers" />
+    <completion string="live" />
+    <completion string="loader" />
+    <completion string="lock" />
+    <completion string="logout" />
+    <completion string="map" />
+    <completion string="markdown" />
+    <completion string="mastodon" />
+    <completion string="megaphone" />
+    <completion string="menu" />
+    <completion string="merge" />
+    <completion string="mobile" />
+    <completion string="money" />
+    <completion string="moon" />
+    <completion string="open" />
+    <completion string="order-alpha-asc" />
+    <completion string="order-alpha-desc" />
+    <completion string="order-num-asc" />
+    <completion string="order-num-desc" />
+    <completion string="page" />
+    <completion string="palette" />
+    <completion string="paragraph" />
+    <completion string="parent" />
+    <completion string="paypal" />
+    <completion string="pen" />
+    <completion string="phone" />
+    <completion string="pin" />
+    <completion string="pinterest" />
+    <completion string="pipette" />
+    <completion string="plane" />
+    <completion string="play" />
+    <completion string="plus" />
+    <completion string="preview" />
+    <completion string="print" />
+    <completion string="protected" />
+    <completion string="qr-code" />
+    <completion string="question" />
+    <completion string="quote" />
+    <completion string="refresh" />
+    <completion string="remove" />
+    <completion string="rocket" />
+    <completion string="rss" />
+    <completion string="scroll-to-bottom" />
+    <completion string="search" />
+    <completion string="select-all" />
+    <completion string="server" />
+    <completion string="settings" />
+    <completion string="share" />
+    <completion string="shield" />
+    <completion string="shuffle" />
+    <completion string="shut-down" />
+    <completion string="sitemap" />
+    <completion string="smile" />
+    <completion string="sort" />
+    <completion string="sparkling" />
+    <completion string="split" />
+    <completion string="star" />
+    <completion string="star-filled" />
+    <completion string="status-draft" />
+    <completion string="status-listed" />
+    <completion string="status-unlisted" />
+    <completion string="store" />
+    <completion string="strikethrough" />
+    <completion string="subscript" />
+    <completion string="sun" />
+    <completion string="superscript" />
+    <completion string="table" />
+    <completion string="tablet" />
+    <completion string="tag" />
+    <completion string="template" />
+    <completion string="terminal" />
+    <completion string="text" />
+    <completion string="text-bottom" />
+    <completion string="text-center" />
+    <completion string="text-justify" />
+    <completion string="text-left" />
+    <completion string="text-middle" />
+    <completion string="text-right" />
+    <completion string="text-top" />
+    <completion string="ticket" />
+    <completion string="tiktok" />
+    <completion string="title" />
+    <completion string="toggle-off" />
+    <completion string="toggle-on" />
+    <completion string="translate" />
+    <completion string="trash" />
+    <completion string="underline" />
+    <completion string="undo" />
+    <completion string="unlock" />
+    <completion string="upload" />
+    <completion string="url" />
+    <completion string="user" />
+    <completion string="users" />
+    <completion string="video" />
+    <completion string="vimeo" />
+    <completion string="wallet" />
+    <completion string="wand" />
+    <completion string="whatsapp" />
+    <completion string="wheelchair" />
+    <completion string="window" />
+    <completion string="youtube" />
+  </set>
+  <set name="kirby.classes" symbol="class">
+    <completion string="A" />
+    <completion string="After" />
+    <completion string="ApcuCache" />
+    <completion string="Api" />
+    <completion string="AppCaches" />
+    <completion string="AppErrors" />
+    <completion string="AppPlugins" />
+    <completion string="AppTranslations" />
+    <completion string="AppUsers" />
+    <completion string="Argument" />
+    <completion string="ArgumentListNode" />
+    <completion string="Arguments" />
+    <completion string="ArithmeticNode" />
+    <completion string="ArrayListNode" />
+    <completion string="Asset" />
+    <completion string="Assets" />
+    <completion string="AudioFilePreview" />
+    <completion string="Auth" />
+    <completion string="AuthException" />
+    <completion string="Autofocus" />
+    <completion string="AutoSession" />
+    <completion string="BadMethodCallException" />
+    <completion string="BasicAuth" />
+    <completion string="BearerAuth" />
+    <completion string="Before" />
+    <completion string="BlockCollectionAccess" />
+    <completion string="BlockConverter" />
+    <completion string="Blocks" />
+    <completion string="BlocksField" />
+    <completion string="BlockUuid" />
+    <completion string="Blueprint" />
+    <completion string="Body" />
+    <completion string="Button" />
+    <completion string="Cache" />
+    <completion string="Camera" />
+    <completion string="Category" />
+    <completion string="Challenge" />
+    <completion string="Changes" />
+    <completion string="ChangesDialog" />
+    <completion string="ClosureNode" />
+    <completion string="CoalesceNode" />
+    <completion string="Collection" />
+    <completion string="Collections" />
+    <completion string="ComparisonNode" />
+    <completion string="Component" />
+    <completion string="Config" />
+    <completion string="Constructor" />
+    <completion string="Content" />
+    <completion string="Controller" />
+    <completion string="Cookie" />
+    <completion string="Core" />
+    <completion string="Cors" />
+    <completion string="Darkroom" />
+    <completion string="Data" />
+    <completion string="Database" />
+    <completion string="Date" />
+    <completion string="Db" />
+    <completion string="DefaultFilePreview" />
+    <completion string="DefaultRunner" />
+    <completion string="DefaultVisitor" />
+    <completion string="Dialog" />
+    <completion string="Dimensions" />
+    <completion string="Dir" />
+    <completion string="Doc" />
+    <completion string="Docs" />
+    <completion string="Document" />
+    <completion string="Dom" />
+    <completion string="DomHandler" />
+    <completion string="Drawer" />
+    <completion string="Dropdown" />
+    <completion string="DuplicateException" />
+    <completion string="Element" />
+    <completion string="Email" />
+    <completion string="EmailChallenge" />
+    <completion string="EmptyState" />
+    <completion string="EntriesField" />
+    <completion string="Environment" />
+    <completion string="ErrorPageException" />
+    <completion string="Escape" />
+    <completion string="Event" />
+    <completion string="Events" />
+    <completion string="Example" />
+    <completion string="Exception" />
+    <completion string="Exif" />
+    <completion string="Expression" />
+    <completion string="F" />
+    <completion string="Facade" />
+    <completion string="Field" />
+    <completion string="FieldClass" />
+    <completion string="FieldOptions" />
+    <completion string="Fields" />
+    <completion string="Fieldset" />
+    <completion string="Fieldsets" />
+    <completion string="FieldUuid" />
+    <completion string="File" />
+    <completion string="FileActions" />
+    <completion string="FileBlueprint" />
+    <completion string="FileCache" />
+    <completion string="FileItem" />
+    <completion string="FileModifications" />
+    <completion string="Filename" />
+    <completion string="FilePermissions" />
+    <completion string="FilePicker" />
+    <completion string="FilePreview" />
+    <completion string="FileRules" />
+    <completion string="Files" />
+    <completion string="FilesCollector" />
+    <completion string="FileSessionStore" />
+    <completion string="FileUuid" />
+    <completion string="FileVersion" />
+    <completion string="Find" />
+    <completion string="Focus" />
+    <completion string="Form" />
+    <completion string="Frontmatter" />
+    <completion string="GdLib" />
+    <completion string="GlobalFunctionNode" />
+    <completion string="Gravity" />
+    <completion string="Handler" />
+    <completion string="HasChildren" />
+    <completion string="HasFiles" />
+    <completion string="HasMethods" />
+    <completion string="HasModels" />
+    <completion string="HasSiblings" />
+    <completion string="HasUuids" />
+    <completion string="Header" />
+    <completion string="Help" />
+    <completion string="Helpers" />
+    <completion string="Home" />
+    <completion string="Html" />
+    <completion string="I18n" />
+    <completion string="Icon" />
+    <completion string="Identifiable" />
+    <completion string="Idn" />
+    <completion string="Image" />
+    <completion string="ImageFilePreview" />
+    <completion string="ImageMagick" />
+    <completion string="Imagick" />
+    <completion string="ImmutableMemoryStorage" />
+    <completion string="Ingredients" />
+    <completion string="Inline" />
+    <completion string="InvalidArgumentException" />
+    <completion string="IsFile" />
+    <completion string="Item" />
+    <completion string="Items" />
+    <completion string="Iterator" />
+    <completion string="Json" />
+    <completion string="KirbyTag" />
+    <completion string="KirbyTags" />
+    <completion string="Label" />
+    <completion string="LanguageCreateButton" />
+    <completion string="LanguageDeleteButton" />
+    <completion string="LanguagePermissions" />
+    <completion string="LanguageRouter" />
+    <completion string="LanguageRoutes" />
+    <completion string="LanguageRules" />
+    <completion string="LanguagesDropdown" />
+    <completion string="LanguageSettingsButton" />
+    <completion string="LanguageVariable" />
+    <completion string="LayoutColumn" />
+    <completion string="LayoutColumns" />
+    <completion string="LayoutField" />
+    <completion string="LazyCollection" />
+    <completion string="LazyValue" />
+    <completion string="License" />
+    <completion string="LicenseStatus" />
+    <completion string="LicenseType" />
+    <completion string="LiteralNode" />
+    <completion string="Loader" />
+    <completion string="Locale" />
+    <completion string="Location" />
+    <completion string="Lock" />
+    <completion string="LockedContentException" />
+    <completion string="LogicalNode" />
+    <completion string="LogicException" />
+    <completion string="Markdown" />
+    <completion string="Max" />
+    <completion string="Media" />
+    <completion string="MemberAccessNode" />
+    <completion string="MemCached" />
+    <completion string="MemoryCache" />
+    <completion string="MemoryStorage" />
+    <completion string="Menu" />
+    <completion string="Method" />
+    <completion string="Mime" />
+    <completion string="Min" />
+    <completion string="Model" />
+    <completion string="ModelCommit" />
+    <completion string="ModelItem" />
+    <completion string="ModelPermissions" />
+    <completion string="ModelsCollector" />
+    <completion string="ModelState" />
+    <completion string="ModelUuid" />
+    <completion string="ModelWithContent" />
+    <completion string="Mysql" />
+    <completion string="Nest" />
+    <completion string="NestCollection" />
+    <completion string="NestObject" />
+    <completion string="NextRouteException" />
+    <completion string="Node" />
+    <completion string="NotFoundException" />
+    <completion string="NullCache" />
+    <completion string="Obj" />
+    <completion string="OpenButton" />
+    <completion string="Option" />
+    <completion string="Options" />
+    <completion string="OptionsApi" />
+    <completion string="OptionsProvider" />
+    <completion string="OptionsQuery" />
+    <completion string="Page" />
+    <completion string="PageActions" />
+    <completion string="PageBlueprint" />
+    <completion string="PageCopy" />
+    <completion string="PageCreateDialog" />
+    <completion string="PageItem" />
+    <completion string="PagePermissions" />
+    <completion string="PagePicker" />
+    <completion string="PageRules" />
+    <completion string="PagesCollector" />
+    <completion string="PageSiblings" />
+    <completion string="PageStatusButton" />
+    <completion string="PageTree" />
+    <completion string="PageUuid" />
+    <completion string="Pagination" />
+    <completion string="Panel" />
+    <completion string="Params" />
+    <completion string="Parser" />
+    <completion string="Parsley" />
+    <completion string="Path" />
+    <completion string="PdfFilePreview" />
+    <completion string="PermissionException" />
+    <completion string="Permissions" />
+    <completion string="PHP" />
+    <completion string="PHPMailer" />
+    <completion string="Picker" />
+    <completion string="Placeholder" />
+    <completion string="Plain" />
+    <completion string="PlainTextStorage" />
+    <completion string="Plugin" />
+    <completion string="Plugins" />
+    <completion string="PreviewButton" />
+    <completion string="Prop" />
+    <completion string="QrCode" />
+    <completion string="Query" />
+    <completion string="R" />
+    <completion string="Range" />
+    <completion string="Redirect" />
+    <completion string="RedisCache" />
+    <completion string="Remote" />
+    <completion string="Request" />
+    <completion string="Response" />
+    <completion string="Responses" />
+    <completion string="Role" />
+    <completion string="Roles" />
+    <completion string="Route" />
+    <completion string="Router" />
+    <completion string="Runner" />
+    <completion string="S" />
+    <completion string="Sane" />
+    <completion string="Schema" />
+    <completion string="Scope" />
+    <completion string="Search" />
+    <completion string="Section" />
+    <completion string="Segment" />
+    <completion string="Segments" />
+    <completion string="Session" />
+    <completion string="SessionAuth" />
+    <completion string="Sessions" />
+    <completion string="SessionStore" />
+    <completion string="SettingsButton" />
+    <completion string="Silo" />
+    <completion string="Site" />
+    <completion string="SiteActions" />
+    <completion string="SiteBlueprint" />
+    <completion string="SitePermissions" />
+    <completion string="SiteRules" />
+    <completion string="SiteUuid" />
+    <completion string="Slot" />
+    <completion string="Slots" />
+    <completion string="SmartyPants" />
+    <completion string="Snippet" />
+    <completion string="Sql" />
+    <completion string="Sqlite" />
+    <completion string="Stat" />
+    <completion string="Stats" />
+    <completion string="StatsField" />
+    <completion string="Status" />
+    <completion string="Storage" />
+    <completion string="Str" />
+    <completion string="Structure" />
+    <completion string="StructureObject" />
+    <completion string="StructureUuid" />
+    <completion string="Svg" />
+    <completion string="Svgz" />
+    <completion string="SymmetricCrypto" />
+    <completion string="System" />
+    <completion string="Template" />
+    <completion string="TernaryNode" />
+    <completion string="Token" />
+    <completion string="Tokenizer" />
+    <completion string="TokenType" />
+    <completion string="Totp" />
+    <completion string="TotpChallenge" />
+    <completion string="Tpl" />
+    <completion string="Translatable" />
+    <completion string="Translation" />
+    <completion string="Translations" />
+    <completion string="Txt" />
+    <completion string="UpdateStatus" />
+    <completion string="Upload" />
+    <completion string="Uri" />
+    <completion string="Url" />
+    <completion string="User" />
+    <completion string="UserActions" />
+    <completion string="UserBlueprint" />
+    <completion string="UserItem" />
+    <completion string="UserPermissions" />
+    <completion string="UserPicker" />
+    <completion string="UserRules" />
+    <completion string="UsersCollector" />
+    <completion string="UserTotpDisableDialog" />
+    <completion string="UserTotpEnableDialog" />
+    <completion string="UserUuid" />
+    <completion string="Uuid" />
+    <completion string="Uuids" />
+    <completion string="V" />
+    <completion string="Validation" />
+    <completion string="Validations" />
+    <completion string="Value" />
+    <completion string="VariableNode" />
+    <completion string="Version" />
+    <completion string="VersionCache" />
+    <completion string="VersionId" />
+    <completion string="VersionRules" />
+    <completion string="Versions" />
+    <completion string="VersionsButton" />
+    <completion string="VideoFilePreview" />
+    <completion string="View" />
+    <completion string="ViewButton" />
+    <completion string="ViewButtons" />
+    <completion string="Visitor" />
+    <completion string="VolatileHeaders" />
+    <completion string="When" />
+    <completion string="Width" />
+    <completion string="Xml" />
+    <completion string="Yaml" />
+    <completion string="YamlSpyc" />
+    <completion string="YamlSymfony" />
+  </set>
+  <set name="kirby.instance.block" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="content" />
+    <completion string="controller" />
+    <completion string="excerpt" />
+    <completion string="field" />
+    <completion string="getMethod" />
+    <completion string="hasMethod" />
+    <completion string="hasNext" />
+    <completion string="hasPrev" />
+    <completion string="id" />
+    <completion string="indexOf" />
+    <completion string="is" />
+    <completion string="isEmpty" />
+    <completion string="isFirst" />
+    <completion string="isHidden" />
+    <completion string="isLast" />
+    <completion string="isNotEmpty" />
+    <completion string="isNth" />
+    <completion string="kirby" />
+    <completion string="next" />
+    <completion string="nextAll" />
+    <completion string="parent" />
+    <completion string="prev" />
+    <completion string="prevAll" />
+    <completion string="siblings" />
+    <completion string="toArray" />
+    <completion string="toField" />
+    <completion string="toHtml" />
+    <completion string="type" />
+  </set>
+  <set name="kirby.instance.blocks" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="add" />
+    <completion string="append" />
+    <completion string="chunk" />
+    <completion string="clone" />
+    <completion string="count" />
+    <completion string="current" />
+    <completion string="data" />
+    <completion string="empty" />
+    <completion string="excerpt" />
+    <completion string="extend" />
+    <completion string="field" />
+    <completion string="filter" />
+    <completion string="filterBy" />
+    <completion string="find" />
+    <completion string="findBy" />
+    <completion string="findByKey" />
+    <completion string="first" />
+    <completion string="flip" />
+    <completion string="get" />
+    <completion string="getAttribute" />
+    <completion string="getIterator" />
+    <completion string="getMethod" />
+    <completion string="group" />
+    <completion string="groupBy" />
+    <completion string="has" />
+    <completion string="hasMethod" />
+    <completion string="hasType" />
+    <completion string="indexOf" />
+    <completion string="intersection" />
+    <completion string="intersects" />
+    <completion string="isEmpty" />
+    <completion string="isEven" />
+    <completion string="isNotEmpty" />
+    <completion string="isOdd" />
+    <completion string="join" />
+    <completion string="key" />
+    <completion string="keyOf" />
+    <completion string="keys" />
+    <completion string="last" />
+    <completion string="limit" />
+    <completion string="map" />
+    <completion string="next" />
+    <completion string="not" />
+    <completion string="nth" />
+    <completion string="offset" />
+    <completion string="paginate" />
+    <completion string="pagination" />
+    <completion string="parent" />
+    <completion string="pluck" />
+    <completion string="prepend" />
+    <completion string="prev" />
+    <completion string="query" />
+    <completion string="random" />
+    <completion string="remove" />
+    <completion string="rewind" />
+    <completion string="search" />
+    <completion string="set" />
+    <completion string="shuffle" />
+    <completion string="slice" />
+    <completion string="sort" />
+    <completion string="sortBy" />
+    <completion string="toArray" />
+    <completion string="toHtml" />
+    <completion string="toJson" />
+    <completion string="toString" />
+    <completion string="update" />
+    <completion string="valid" />
+    <completion string="values" />
+    <completion string="when" />
+    <completion string="without" />
+  </set>
+  <set name="kirby.instance.field" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="callback" />
+    <completion string="escape" />
+    <completion string="excerpt" />
+    <completion string="exists" />
+    <completion string="html" />
+    <completion string="inline" />
+    <completion string="isEmpty" />
+    <completion string="isFalse" />
+    <completion string="isNotEmpty" />
+    <completion string="isTrue" />
+    <completion string="isValid" />
+    <completion string="key" />
+    <completion string="kirbytags" />
+    <completion string="kirbytext" />
+    <completion string="kirbytextinline" />
+    <completion string="length" />
+    <completion string="lower" />
+    <completion string="markdown" />
+    <completion string="model" />
+    <completion string="nl2br" />
+    <completion string="or" />
+    <completion string="parent" />
+    <completion string="permalinksToUrls" />
+    <completion string="query" />
+    <completion string="replace" />
+    <completion string="short" />
+    <completion string="slug" />
+    <completion string="smartypants" />
+    <completion string="split" />
+    <completion string="toArray" />
+    <completion string="toBlocks" />
+    <completion string="toBool" />
+    <completion string="toData" />
+    <completion string="toDate" />
+    <completion string="toEntries" />
+    <completion string="toFile" />
+    <completion string="toFiles" />
+    <completion string="toFloat" />
+    <completion string="toInt" />
+    <completion string="toLayouts" />
+    <completion string="toLink" />
+    <completion string="toObject" />
+    <completion string="toPage" />
+    <completion string="toPages" />
+    <completion string="toQrCode" />
+    <completion string="toString" />
+    <completion string="toStructure" />
+    <completion string="toTimestamp" />
+    <completion string="toUrl" />
+    <completion string="toUser" />
+    <completion string="toUsers" />
+    <completion string="upper" />
+    <completion string="value" />
+    <completion string="widont" />
+    <completion string="words" />
+    <completion string="xml" />
+    <completion string="yaml" />
+  </set>
+  <set name="kirby.instance.file" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="apiUrl" />
+    <completion string="asset" />
+    <completion string="base64" />
+    <completion string="blueprint" />
+    <completion string="blueprints" />
+    <completion string="blur" />
+    <completion string="bw" />
+    <completion string="changeName" />
+    <completion string="changeSort" />
+    <completion string="changeStorage" />
+    <completion string="changeTemplate" />
+    <completion string="clone" />
+    <completion string="content" />
+    <completion string="contentFileData" />
+    <completion string="copy" />
+    <completion string="createDefaultContent" />
+    <completion string="crop" />
+    <completion string="dataUri" />
+    <completion string="decrement" />
+    <completion string="delete" />
+    <completion string="download" />
+    <completion string="errors" />
+    <completion string="exists" />
+    <completion string="extension" />
+    <completion string="filename" />
+    <completion string="files" />
+    <completion string="getMethod" />
+    <completion string="grayscale" />
+    <completion string="greyscale" />
+    <completion string="hardcopy" />
+    <completion string="hash" />
+    <completion string="hasMethod" />
+    <completion string="hasNext" />
+    <completion string="hasPrev" />
+    <completion string="header" />
+    <completion string="html" />
+    <completion string="id" />
+    <completion string="increment" />
+    <completion string="indexOf" />
+    <completion string="is" />
+    <completion string="isAccessible" />
+    <completion string="isFirst" />
+    <completion string="isLast" />
+    <completion string="isListable" />
+    <completion string="isLocked" />
+    <completion string="isNth" />
+    <completion string="isReadable" />
+    <completion string="isResizable" />
+    <completion string="isValid" />
+    <completion string="isViewable" />
+    <completion string="isWritable" />
+    <completion string="kirby" />
+    <completion string="lock" />
+    <completion string="manipulate" />
+    <completion string="match" />
+    <completion string="mediaDir" />
+    <completion string="mediaHash" />
+    <completion string="mediaRoot" />
+    <completion string="mediaToken" />
+    <completion string="mediaUrl" />
+    <completion string="mime" />
+    <completion string="model" />
+    <completion string="modified" />
+    <completion string="move" />
+    <completion string="name" />
+    <completion string="next" />
+    <completion string="nextAll" />
+    <completion string="niceSize" />
+    <completion string="page" />
+    <completion string="panel" />
+    <completion string="parent" />
+    <completion string="parentId" />
+    <completion string="parents" />
+    <completion string="permalink" />
+    <completion string="permissions" />
+    <completion string="prev" />
+    <completion string="prevAll" />
+    <completion string="previewUrl" />
+    <completion string="publish" />
+    <completion string="purge" />
+    <completion string="quality" />
+    <completion string="query" />
+    <completion string="read" />
+    <completion string="readContent" />
+    <completion string="realpath" />
+    <completion string="rename" />
+    <completion string="replace" />
+    <completion string="resize" />
+    <completion string="root" />
+    <completion string="sanitizeContents" />
+    <completion string="save" />
+    <completion string="sha1" />
+    <completion string="sharpen" />
+    <completion string="siblings" />
+    <completion string="site" />
+    <completion string="size" />
+    <completion string="srcset" />
+    <completion string="storage" />
+    <completion string="template" />
+    <completion string="templateSiblings" />
+    <completion string="thumb" />
+    <completion string="toArray" />
+    <completion string="toJson" />
+    <completion string="toSafeString" />
+    <completion string="toString" />
+    <completion string="translation" />
+    <completion string="translations" />
+    <completion string="type" />
+    <completion string="unpublish" />
+    <completion string="update" />
+    <completion string="url" />
+    <completion string="uuid" />
+    <completion string="validateContents" />
+    <completion string="version" />
+    <completion string="versions" />
+    <completion string="write" />
+    <completion string="writeContent" />
+  </set>
+  <set name="kirby.instance.files" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="add" />
+    <completion string="append" />
+    <completion string="changeSort" />
+    <completion string="chunk" />
+    <completion string="clone" />
+    <completion string="count" />
+    <completion string="current" />
+    <completion string="data" />
+    <completion string="delete" />
+    <completion string="empty" />
+    <completion string="extend" />
+    <completion string="filter" />
+    <completion string="filterBy" />
+    <completion string="find" />
+    <completion string="findBy" />
+    <completion string="findByKey" />
+    <completion string="first" />
+    <completion string="flip" />
+    <completion string="get" />
+    <completion string="getAttribute" />
+    <completion string="getIterator" />
+    <completion string="getMethod" />
+    <completion string="group" />
+    <completion string="groupBy" />
+    <completion string="has" />
+    <completion string="hasMethod" />
+    <completion string="indexOf" />
+    <completion string="intersection" />
+    <completion string="intersects" />
+    <completion string="isEmpty" />
+    <completion string="isEven" />
+    <completion string="isNotEmpty" />
+    <completion string="isOdd" />
+    <completion string="join" />
+    <completion string="key" />
+    <completion string="keyOf" />
+    <completion string="keys" />
+    <completion string="last" />
+    <completion string="limit" />
+    <completion string="map" />
+    <completion string="next" />
+    <completion string="niceSize" />
+    <completion string="not" />
+    <completion string="nth" />
+    <completion string="offset" />
+    <completion string="paginate" />
+    <completion string="pagination" />
+    <completion string="parent" />
+    <completion string="pluck" />
+    <completion string="prepend" />
+    <completion string="prev" />
+    <completion string="query" />
+    <completion string="random" />
+    <completion string="remove" />
+    <completion string="rewind" />
+    <completion string="search" />
+    <completion string="set" />
+    <completion string="shuffle" />
+    <completion string="size" />
+    <completion string="slice" />
+    <completion string="sort" />
+    <completion string="sortBy" />
+    <completion string="sorted" />
+    <completion string="template" />
+    <completion string="toArray" />
+    <completion string="toJson" />
+    <completion string="toString" />
+    <completion string="update" />
+    <completion string="valid" />
+    <completion string="values" />
+    <completion string="when" />
+    <completion string="without" />
+  </set>
+  <set name="kirby.instance.image" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="dimensions" />
+    <completion string="exif" />
+    <completion string="height" />
+    <completion string="imagesize" />
+    <completion string="isLandscape" />
+    <completion string="isPortrait" />
+    <completion string="isSquare" />
+    <completion string="orientation" />
+    <completion string="ratio" />
+    <completion string="width" />
+  </set>
+  <set name="kirby.instance.kirby" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="api" />
+    <completion string="apply" />
+    <completion string="auth" />
+    <completion string="blueprints" />
+    <completion string="cache" />
+    <completion string="call" />
+    <completion string="clone" />
+    <completion string="collection" />
+    <completion string="collections" />
+    <completion string="component" />
+    <completion string="contentExtension" />
+    <completion string="contentIgnore" />
+    <completion string="contentToken" />
+    <completion string="controller" />
+    <completion string="core" />
+    <completion string="csrf" />
+    <completion string="currentLanguage" />
+    <completion string="defaultLanguage" />
+    <completion string="detectedLanguage" />
+    <completion string="disguiseFilePath" />
+    <completion string="email" />
+    <completion string="environment" />
+    <completion string="extend" />
+    <completion string="extension" />
+    <completion string="extensions" />
+    <completion string="file" />
+    <completion string="image" />
+    <completion string="impersonate" />
+    <completion string="io" />
+    <completion string="isCorsEnabled" />
+    <completion string="isNativeComponent" />
+    <completion string="kirbytag" />
+    <completion string="kirbytags" />
+    <completion string="kirbytext" />
+    <completion string="language" />
+    <completion string="languageCode" />
+    <completion string="languages" />
+    <completion string="load" />
+    <completion string="markdown" />
+    <completion string="models" />
+    <completion string="multilang" />
+    <completion string="nativeComponent" />
+    <completion string="nonce" />
+    <completion string="option" />
+    <completion string="options" />
+    <completion string="page" />
+    <completion string="panelLanguage" />
+    <completion string="path" />
+    <completion string="plugins" />
+    <completion string="render" />
+    <completion string="request" />
+    <completion string="resolve" />
+    <completion string="resolveFile" />
+    <completion string="response" />
+    <completion string="role" />
+    <completion string="roles" />
+    <completion string="root" />
+    <completion string="roots" />
+    <completion string="route" />
+    <completion string="router" />
+    <completion string="routes" />
+    <completion string="session" />
+    <completion string="sessionHandler" />
+    <completion string="setCurrentLanguage" />
+    <completion string="setCurrentTranslation" />
+    <completion string="setSite" />
+    <completion string="site" />
+    <completion string="smartypants" />
+    <completion string="snippet" />
+    <completion string="storage" />
+    <completion string="system" />
+    <completion string="template" />
+    <completion string="thumb" />
+    <completion string="translation" />
+    <completion string="translations" />
+    <completion string="trigger" />
+    <completion string="url" />
+    <completion string="urls" />
+    <completion string="user" />
+    <completion string="users" />
+    <completion string="visitor" />
+  </set>
+  <set name="kirby.instance.language" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="baseUrl" />
+    <completion string="clone" />
+    <completion string="code" />
+    <completion string="delete" />
+    <completion string="direction" />
+    <completion string="exists" />
+    <completion string="hasCustomDomain" />
+    <completion string="hasNext" />
+    <completion string="hasPrev" />
+    <completion string="id" />
+    <completion string="indexOf" />
+    <completion string="is" />
+    <completion string="isDefault" />
+    <completion string="isDeletable" />
+    <completion string="isFirst" />
+    <completion string="isLast" />
+    <completion string="isNth" />
+    <completion string="isSingle" />
+    <completion string="kirby" />
+    <completion string="locale" />
+    <completion string="name" />
+    <completion string="next" />
+    <completion string="nextAll" />
+    <completion string="path" />
+    <completion string="pattern" />
+    <completion string="permissions" />
+    <completion string="prev" />
+    <completion string="prevAll" />
+    <completion string="root" />
+    <completion string="router" />
+    <completion string="rules" />
+    <completion string="save" />
+    <completion string="siblings" />
+    <completion string="slugs" />
+    <completion string="smartypants" />
+    <completion string="toArray" />
+    <completion string="translations" />
+    <completion string="update" />
+    <completion string="url" />
+    <completion string="variable" />
+  </set>
+  <set name="kirby.instance.languages" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="add" />
+    <completion string="append" />
+    <completion string="chunk" />
+    <completion string="clone" />
+    <completion string="codes" />
+    <completion string="count" />
+    <completion string="create" />
+    <completion string="current" />
+    <completion string="data" />
+    <completion string="default" />
+    <completion string="empty" />
+    <completion string="extend" />
+    <completion string="filter" />
+    <completion string="filterBy" />
+    <completion string="find" />
+    <completion string="findBy" />
+    <completion string="findByKey" />
+    <completion string="first" />
+    <completion string="flip" />
+    <completion string="get" />
+    <completion string="getAttribute" />
+    <completion string="getIterator" />
+    <completion string="getMethod" />
+    <completion string="group" />
+    <completion string="groupBy" />
+    <completion string="has" />
+    <completion string="hasMethod" />
+    <completion string="indexOf" />
+    <completion string="intersection" />
+    <completion string="intersects" />
+    <completion string="isEmpty" />
+    <completion string="isEven" />
+    <completion string="isNotEmpty" />
+    <completion string="isOdd" />
+    <completion string="join" />
+    <completion string="key" />
+    <completion string="keyOf" />
+    <completion string="keys" />
+    <completion string="last" />
+    <completion string="limit" />
+    <completion string="map" />
+    <completion string="next" />
+    <completion string="not" />
+    <completion string="nth" />
+    <completion string="offset" />
+    <completion string="paginate" />
+    <completion string="pagination" />
+    <completion string="parent" />
+    <completion string="pluck" />
+    <completion string="prepend" />
+    <completion string="prev" />
+    <completion string="query" />
+    <completion string="random" />
+    <completion string="remove" />
+    <completion string="rewind" />
+    <completion string="search" />
+    <completion string="set" />
+    <completion string="shuffle" />
+    <completion string="slice" />
+    <completion string="sort" />
+    <completion string="sortBy" />
+    <completion string="toArray" />
+    <completion string="toJson" />
+    <completion string="toString" />
+    <completion string="update" />
+    <completion string="valid" />
+    <completion string="values" />
+    <completion string="when" />
+    <completion string="without" />
+  </set>
+  <set name="kirby.instance.layout" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="attrs" />
+    <completion string="columns" />
+    <completion string="field" />
+    <completion string="getMethod" />
+    <completion string="hasMethod" />
+    <completion string="hasNext" />
+    <completion string="hasPrev" />
+    <completion string="id" />
+    <completion string="indexOf" />
+    <completion string="is" />
+    <completion string="isEmpty" />
+    <completion string="isFirst" />
+    <completion string="isLast" />
+    <completion string="isNotEmpty" />
+    <completion string="isNth" />
+    <completion string="kirby" />
+    <completion string="next" />
+    <completion string="nextAll" />
+    <completion string="parent" />
+    <completion string="prev" />
+    <completion string="prevAll" />
+    <completion string="siblings" />
+    <completion string="toArray" />
+  </set>
+  <set name="kirby.instance.layouts" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="add" />
+    <completion string="append" />
+    <completion string="chunk" />
+    <completion string="clone" />
+    <completion string="count" />
+    <completion string="current" />
+    <completion string="data" />
+    <completion string="empty" />
+    <completion string="extend" />
+    <completion string="field" />
+    <completion string="filter" />
+    <completion string="filterBy" />
+    <completion string="find" />
+    <completion string="findBy" />
+    <completion string="findByKey" />
+    <completion string="first" />
+    <completion string="flip" />
+    <completion string="get" />
+    <completion string="getAttribute" />
+    <completion string="getIterator" />
+    <completion string="getMethod" />
+    <completion string="group" />
+    <completion string="groupBy" />
+    <completion string="has" />
+    <completion string="hasBlockType" />
+    <completion string="hasMethod" />
+    <completion string="indexOf" />
+    <completion string="intersection" />
+    <completion string="intersects" />
+    <completion string="isEmpty" />
+    <completion string="isEven" />
+    <completion string="isNotEmpty" />
+    <completion string="isOdd" />
+    <completion string="join" />
+    <completion string="key" />
+    <completion string="keyOf" />
+    <completion string="keys" />
+    <completion string="last" />
+    <completion string="limit" />
+    <completion string="map" />
+    <completion string="next" />
+    <completion string="not" />
+    <completion string="nth" />
+    <completion string="offset" />
+    <completion string="paginate" />
+    <completion string="pagination" />
+    <completion string="parent" />
+    <completion string="pluck" />
+    <completion string="prepend" />
+    <completion string="prev" />
+    <completion string="query" />
+    <completion string="random" />
+    <completion string="remove" />
+    <completion string="rewind" />
+    <completion string="search" />
+    <completion string="set" />
+    <completion string="shuffle" />
+    <completion string="slice" />
+    <completion string="sort" />
+    <completion string="sortBy" />
+    <completion string="toArray" />
+    <completion string="toBlocks" />
+    <completion string="toJson" />
+    <completion string="toString" />
+    <completion string="update" />
+    <completion string="valid" />
+    <completion string="values" />
+    <completion string="when" />
+    <completion string="without" />
+  </set>
+  <set name="kirby.instance.page" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="apiUrl" />
+    <completion string="audio" />
+    <completion string="blueprint" />
+    <completion string="blueprints" />
+    <completion string="changeNum" />
+    <completion string="changeSlug" />
+    <completion string="changeSort" />
+    <completion string="changeStatus" />
+    <completion string="changeStorage" />
+    <completion string="changeTemplate" />
+    <completion string="changeTitle" />
+    <completion string="children" />
+    <completion string="childrenAndDrafts" />
+    <completion string="clone" />
+    <completion string="code" />
+    <completion string="content" />
+    <completion string="contentFileData" />
+    <completion string="controller" />
+    <completion string="copy" />
+    <completion string="createChild" />
+    <completion string="createDefaultContent" />
+    <completion string="createFile" />
+    <completion string="createNum" />
+    <completion string="decrement" />
+    <completion string="delete" />
+    <completion string="depth" />
+    <completion string="dirname" />
+    <completion string="diruri" />
+    <completion string="documents" />
+    <completion string="draft" />
+    <completion string="drafts" />
+    <completion string="duplicate" />
+    <completion string="errors" />
+    <completion string="exists" />
+    <completion string="file" />
+    <completion string="files" />
+    <completion string="find" />
+    <completion string="findPageOrDraft" />
+    <completion string="getMethod" />
+    <completion string="go" />
+    <completion string="grandChildren" />
+    <completion string="hardcopy" />
+    <completion string="hasAudio" />
+    <completion string="hasChildren" />
+    <completion string="hasCode" />
+    <completion string="hasDocuments" />
+    <completion string="hasDrafts" />
+    <completion string="hasFiles" />
+    <completion string="hasImages" />
+    <completion string="hasListedChildren" />
+    <completion string="hasMethod" />
+    <completion string="hasNext" />
+    <completion string="hasNextListed" />
+    <completion string="hasNextUnlisted" />
+    <completion string="hasPrev" />
+    <completion string="hasPrevListed" />
+    <completion string="hasPrevUnlisted" />
+    <completion string="hasTemplate" />
+    <completion string="hasUnlistedChildren" />
+    <completion string="hasVideos" />
+    <completion string="id" />
+    <completion string="image" />
+    <completion string="images" />
+    <completion string="increment" />
+    <completion string="index" />
+    <completion string="indexOf" />
+    <completion string="intendedTemplate" />
+    <completion string="inventory" />
+    <completion string="is" />
+    <completion string="isAccessible" />
+    <completion string="isActive" />
+    <completion string="isAncestorOf" />
+    <completion string="isCacheable" />
+    <completion string="isChildOf" />
+    <completion string="isDescendantOf" />
+    <completion string="isDescendantOfActive" />
+    <completion string="isDraft" />
+    <completion string="isErrorPage" />
+    <completion string="isFirst" />
+    <completion string="isHomeOrErrorPage" />
+    <completion string="isHomePage" />
+    <completion string="isLast" />
+    <completion string="isListable" />
+    <completion string="isListed" />
+    <completion string="isLocked" />
+    <completion string="isMovableTo" />
+    <completion string="isNth" />
+    <completion string="isOpen" />
+    <completion string="isPublished" />
+    <completion string="isReadable" />
+    <completion string="isSortable" />
+    <completion string="isUnlisted" />
+    <completion string="isValid" />
+    <completion string="kirby" />
+    <completion string="lock" />
+    <completion string="mediaDir" />
+    <completion string="mediaRoot" />
+    <completion string="mediaUrl" />
+    <completion string="modified" />
+    <completion string="move" />
+    <completion string="next" />
+    <completion string="nextAll" />
+    <completion string="nextListed" />
+    <completion string="nextUnlisted" />
+    <completion string="num" />
+    <completion string="panel" />
+    <completion string="parent" />
+    <completion string="parentId" />
+    <completion string="parentModel" />
+    <completion string="parents" />
+    <completion string="permalink" />
+    <completion string="permissions" />
+    <completion string="prev" />
+    <completion string="prevAll" />
+    <completion string="previewUrl" />
+    <completion string="prevListed" />
+    <completion string="prevUnlisted" />
+    <completion string="publish" />
+    <completion string="purge" />
+    <completion string="query" />
+    <completion string="readContent" />
+    <completion string="render" />
+    <completion string="renderVersionFromRequest" />
+    <completion string="representation" />
+    <completion string="resortSiblingsAfterUnlisting" />
+    <completion string="root" />
+    <completion string="save" />
+    <completion string="search" />
+    <completion string="siblings" />
+    <completion string="site" />
+    <completion string="slug" />
+    <completion string="status" />
+    <completion string="storage" />
+    <completion string="template" />
+    <completion string="templateSiblings" />
+    <completion string="title" />
+    <completion string="toArray" />
+    <completion string="toSafeString" />
+    <completion string="toString" />
+    <completion string="translation" />
+    <completion string="translations" />
+    <completion string="uid" />
+    <completion string="unpublish" />
+    <completion string="update" />
+    <completion string="uri" />
+    <completion string="url" />
+    <completion string="urlForLanguage" />
+    <completion string="uuid" />
+    <completion string="version" />
+    <completion string="versions" />
+    <completion string="videos" />
+    <completion string="writeContent" />
+  </set>
+  <set name="kirby.instance.pages" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="add" />
+    <completion string="append" />
+    <completion string="audio" />
+    <completion string="children" />
+    <completion string="chunk" />
+    <completion string="clone" />
+    <completion string="code" />
+    <completion string="count" />
+    <completion string="current" />
+    <completion string="data" />
+    <completion string="delete" />
+    <completion string="documents" />
+    <completion string="drafts" />
+    <completion string="empty" />
+    <completion string="extend" />
+    <completion string="files" />
+    <completion string="filter" />
+    <completion string="filterBy" />
+    <completion string="find" />
+    <completion string="findBy" />
+    <completion string="findByKey" />
+    <completion string="findOpen" />
+    <completion string="first" />
+    <completion string="flip" />
+    <completion string="get" />
+    <completion string="getAttribute" />
+    <completion string="getIterator" />
+    <completion string="getMethod" />
+    <completion string="group" />
+    <completion string="groupBy" />
+    <completion string="has" />
+    <completion string="hasMethod" />
+    <completion string="images" />
+    <completion string="index" />
+    <completion string="indexOf" />
+    <completion string="intersection" />
+    <completion string="intersects" />
+    <completion string="isEmpty" />
+    <completion string="isEven" />
+    <completion string="isNotEmpty" />
+    <completion string="isOdd" />
+    <completion string="join" />
+    <completion string="key" />
+    <completion string="keyOf" />
+    <completion string="keys" />
+    <completion string="last" />
+    <completion string="limit" />
+    <completion string="listed" />
+    <completion string="map" />
+    <completion string="merge" />
+    <completion string="next" />
+    <completion string="not" />
+    <completion string="notTemplate" />
+    <completion string="nth" />
+    <completion string="nums" />
+    <completion string="offset" />
+    <completion string="paginate" />
+    <completion string="pagination" />
+    <completion string="parent" />
+    <completion string="pluck" />
+    <completion string="prepend" />
+    <completion string="prev" />
+    <completion string="published" />
+    <completion string="query" />
+    <completion string="random" />
+    <completion string="remove" />
+    <completion string="rewind" />
+    <completion string="search" />
+    <completion string="set" />
+    <completion string="shuffle" />
+    <completion string="slice" />
+    <completion string="sort" />
+    <completion string="sortBy" />
+    <completion string="template" />
+    <completion string="toArray" />
+    <completion string="toJson" />
+    <completion string="toString" />
+    <completion string="unlisted" />
+    <completion string="update" />
+    <completion string="valid" />
+    <completion string="values" />
+    <completion string="videos" />
+    <completion string="when" />
+    <completion string="without" />
+  </set>
+  <set name="kirby.instance.pagination" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="clone" />
+    <completion string="end" />
+    <completion string="firstPage" />
+    <completion string="firstPageUrl" />
+    <completion string="hasNextPage" />
+    <completion string="hasPage" />
+    <completion string="hasPages" />
+    <completion string="hasPrevPage" />
+    <completion string="isFirstPage" />
+    <completion string="isLastPage" />
+    <completion string="lastPage" />
+    <completion string="lastPageUrl" />
+    <completion string="limit" />
+    <completion string="nextPage" />
+    <completion string="nextPageUrl" />
+    <completion string="offset" />
+    <completion string="page" />
+    <completion string="pages" />
+    <completion string="pageUrl" />
+    <completion string="prevPage" />
+    <completion string="prevPageUrl" />
+    <completion string="range" />
+    <completion string="rangeEnd" />
+    <completion string="rangeStart" />
+    <completion string="start" />
+    <completion string="toArray" />
+    <completion string="total" />
+  </set>
+  <set name="kirby.instance.qrCode" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="toDataUri" />
+    <completion string="toImage" />
+    <completion string="toSvg" />
+    <completion string="write" />
+  </set>
+  <set name="kirby.instance.query" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="intercept" />
+    <completion string="resolve" />
+  </set>
+  <set name="kirby.instance.request" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="auth" />
+    <completion string="body" />
+    <completion string="cli" />
+    <completion string="csrf" />
+    <completion string="data" />
+    <completion string="detectRequestMethod" />
+    <completion string="domain" />
+    <completion string="file" />
+    <completion string="files" />
+    <completion string="get" />
+    <completion string="hasAuth" />
+    <completion string="header" />
+    <completion string="headers" />
+    <completion string="is" />
+    <completion string="method" />
+    <completion string="params" />
+    <completion string="path" />
+    <completion string="query" />
+    <completion string="ssl" />
+    <completion string="url" />
+  </set>
+  <set name="kirby.instance.session" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="clear" />
+    <completion string="decrement" />
+    <completion string="get" />
+    <completion string="increment" />
+    <completion string="pull" />
+    <completion string="reload" />
+    <completion string="remove" />
+    <completion string="set" />
+  </set>
+  <set name="kirby.instance.site" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="apiUrl" />
+    <completion string="audio" />
+    <completion string="blueprint" />
+    <completion string="blueprints" />
+    <completion string="breadcrumb" />
+    <completion string="changeStorage" />
+    <completion string="changeTitle" />
+    <completion string="children" />
+    <completion string="childrenAndDrafts" />
+    <completion string="clone" />
+    <completion string="code" />
+    <completion string="content" />
+    <completion string="contentFileData" />
+    <completion string="createChild" />
+    <completion string="createDefaultContent" />
+    <completion string="createFile" />
+    <completion string="decrement" />
+    <completion string="documents" />
+    <completion string="draft" />
+    <completion string="drafts" />
+    <completion string="errorPage" />
+    <completion string="errorPageId" />
+    <completion string="errors" />
+    <completion string="exists" />
+    <completion string="file" />
+    <completion string="files" />
+    <completion string="find" />
+    <completion string="findPageOrDraft" />
+    <completion string="getMethod" />
+    <completion string="grandChildren" />
+    <completion string="hardcopy" />
+    <completion string="hasAudio" />
+    <completion string="hasChildren" />
+    <completion string="hasCode" />
+    <completion string="hasDocuments" />
+    <completion string="hasDrafts" />
+    <completion string="hasFiles" />
+    <completion string="hasImages" />
+    <completion string="hasListedChildren" />
+    <completion string="hasMethod" />
+    <completion string="hasUnlistedChildren" />
+    <completion string="hasVideos" />
+    <completion string="homePage" />
+    <completion string="homePageId" />
+    <completion string="id" />
+    <completion string="image" />
+    <completion string="images" />
+    <completion string="increment" />
+    <completion string="index" />
+    <completion string="inventory" />
+    <completion string="is" />
+    <completion string="isAccessible" />
+    <completion string="isLocked" />
+    <completion string="isValid" />
+    <completion string="kirby" />
+    <completion string="lock" />
+    <completion string="mediaDir" />
+    <completion string="mediaRoot" />
+    <completion string="mediaUrl" />
+    <completion string="modified" />
+    <completion string="page" />
+    <completion string="pages" />
+    <completion string="panel" />
+    <completion string="permissions" />
+    <completion string="previewUrl" />
+    <completion string="purge" />
+    <completion string="query" />
+    <completion string="readContent" />
+    <completion string="root" />
+    <completion string="save" />
+    <completion string="search" />
+    <completion string="site" />
+    <completion string="storage" />
+    <completion string="toArray" />
+    <completion string="toSafeString" />
+    <completion string="toString" />
+    <completion string="translation" />
+    <completion string="translations" />
+    <completion string="update" />
+    <completion string="url" />
+    <completion string="urlForLanguage" />
+    <completion string="uuid" />
+    <completion string="version" />
+    <completion string="versions" />
+    <completion string="videos" />
+    <completion string="visit" />
+    <completion string="wasModifiedAfter" />
+    <completion string="writeContent" />
+  </set>
+  <set name="kirby.instance.user" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="apiUrl" />
+    <completion string="audio" />
+    <completion string="avatar" />
+    <completion string="blueprint" />
+    <completion string="blueprints" />
+    <completion string="changeEmail" />
+    <completion string="changeLanguage" />
+    <completion string="changeName" />
+    <completion string="changePassword" />
+    <completion string="changeRole" />
+    <completion string="changeStorage" />
+    <completion string="changeTotp" />
+    <completion string="clone" />
+    <completion string="code" />
+    <completion string="content" />
+    <completion string="contentFileData" />
+    <completion string="createAvatar" />
+    <completion string="createDefaultContent" />
+    <completion string="createFile" />
+    <completion string="createId" />
+    <completion string="decrement" />
+    <completion string="delete" />
+    <completion string="deleteAvatar" />
+    <completion string="documents" />
+    <completion string="email" />
+    <completion string="errors" />
+    <completion string="exists" />
+    <completion string="file" />
+    <completion string="files" />
+    <completion string="getMethod" />
+    <completion string="hardcopy" />
+    <completion string="hasAudio" />
+    <completion string="hasCode" />
+    <completion string="hasDocuments" />
+    <completion string="hasFiles" />
+    <completion string="hasImages" />
+    <completion string="hasMethod" />
+    <completion string="hasNext" />
+    <completion string="hasPassword" />
+    <completion string="hasPrev" />
+    <completion string="hasVideos" />
+    <completion string="id" />
+    <completion string="image" />
+    <completion string="images" />
+    <completion string="increment" />
+    <completion string="indexOf" />
+    <completion string="inventory" />
+    <completion string="is" />
+    <completion string="isAccessible" />
+    <completion string="isAdmin" />
+    <completion string="isFirst" />
+    <completion string="isKirby" />
+    <completion string="isLast" />
+    <completion string="isLastAdmin" />
+    <completion string="isLastUser" />
+    <completion string="isListable" />
+    <completion string="isLocked" />
+    <completion string="isLoggedIn" />
+    <completion string="isNobody" />
+    <completion string="isNth" />
+    <completion string="isValid" />
+    <completion string="kirby" />
+    <completion string="language" />
+    <completion string="lock" />
+    <completion string="login" />
+    <completion string="loginPasswordless" />
+    <completion string="logout" />
+    <completion string="mediaDir" />
+    <completion string="mediaRoot" />
+    <completion string="mediaUrl" />
+    <completion string="modified" />
+    <completion string="name" />
+    <completion string="nameOrEmail" />
+    <completion string="next" />
+    <completion string="nextAll" />
+    <completion string="panel" />
+    <completion string="password" />
+    <completion string="passwordTimestamp" />
+    <completion string="permissions" />
+    <completion string="prev" />
+    <completion string="prevAll" />
+    <completion string="purge" />
+    <completion string="query" />
+    <completion string="readContent" />
+    <completion string="replaceAvatar" />
+    <completion string="role" />
+    <completion string="roles" />
+    <completion string="root" />
+    <completion string="save" />
+    <completion string="secret" />
+    <completion string="siblings" />
+    <completion string="site" />
+    <completion string="storage" />
+    <completion string="toArray" />
+    <completion string="toSafeString" />
+    <completion string="toString" />
+    <completion string="translation" />
+    <completion string="translations" />
+    <completion string="update" />
+    <completion string="username" />
+    <completion string="uuid" />
+    <completion string="validatePassword" />
+    <completion string="version" />
+    <completion string="versions" />
+    <completion string="videos" />
+    <completion string="writeContent" />
+  </set>
+  <set name="kirby.instance.users" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="add" />
+    <completion string="append" />
+    <completion string="chunk" />
+    <completion string="clone" />
+    <completion string="count" />
+    <completion string="create" />
+    <completion string="current" />
+    <completion string="data" />
+    <completion string="empty" />
+    <completion string="extend" />
+    <completion string="files" />
+    <completion string="filter" />
+    <completion string="filterBy" />
+    <completion string="find" />
+    <completion string="findBy" />
+    <completion string="findByKey" />
+    <completion string="first" />
+    <completion string="flip" />
+    <completion string="get" />
+    <completion string="getAttribute" />
+    <completion string="getIterator" />
+    <completion string="getMethod" />
+    <completion string="group" />
+    <completion string="groupBy" />
+    <completion string="has" />
+    <completion string="hasMethod" />
+    <completion string="hydrate" />
+    <completion string="indexOf" />
+    <completion string="initialize" />
+    <completion string="intersection" />
+    <completion string="intersects" />
+    <completion string="isEmpty" />
+    <completion string="isEven" />
+    <completion string="isNotEmpty" />
+    <completion string="isOdd" />
+    <completion string="join" />
+    <completion string="key" />
+    <completion string="keyOf" />
+    <completion string="keys" />
+    <completion string="last" />
+    <completion string="limit" />
+    <completion string="map" />
+    <completion string="next" />
+    <completion string="not" />
+    <completion string="nth" />
+    <completion string="offset" />
+    <completion string="paginate" />
+    <completion string="pagination" />
+    <completion string="parent" />
+    <completion string="pluck" />
+    <completion string="prepend" />
+    <completion string="prev" />
+    <completion string="query" />
+    <completion string="random" />
+    <completion string="remove" />
+    <completion string="rewind" />
+    <completion string="role" />
+    <completion string="search" />
+    <completion string="set" />
+    <completion string="shuffle" />
+    <completion string="slice" />
+    <completion string="sort" />
+    <completion string="sortBy" />
+    <completion string="toArray" />
+    <completion string="toJson" />
+    <completion string="toString" />
+    <completion string="update" />
+    <completion string="valid" />
+    <completion string="values" />
+    <completion string="when" />
+    <completion string="without" />
+  </set>
+  <set name="kirby.static.a" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="append" />
+    <completion string="apply" />
+    <completion string="average" />
+    <completion string="count" />
+    <completion string="every" />
+    <completion string="extend" />
+    <completion string="fill" />
+    <completion string="filter" />
+    <completion string="find" />
+    <completion string="first" />
+    <completion string="flip" />
+    <completion string="get" />
+    <completion string="has" />
+    <completion string="implode" />
+    <completion string="isAssociative" />
+    <completion string="join" />
+    <completion string="keyBy" />
+    <completion string="last" />
+    <completion string="map" />
+    <completion string="merge" />
+    <completion string="missing" />
+    <completion string="move" />
+    <completion string="nest" />
+    <completion string="nestByKeys" />
+    <completion string="pluck" />
+    <completion string="prepend" />
+    <completion string="random" />
+    <completion string="reduce" />
+    <completion string="shuffle" />
+    <completion string="slice" />
+    <completion string="some" />
+    <completion string="sort" />
+    <completion string="sum" />
+    <completion string="update" />
+    <completion string="without" />
+    <completion string="wrap" />
+  </set>
+  <set name="kirby.static.block" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="extendModels" />
+    <completion string="factory" />
+    <completion string="model" />
+  </set>
+  <set name="kirby.static.blocks" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="factory" />
+    <completion string="parse" />
+    <completion string="sortArgs" />
+  </set>
+  <set name="kirby.static.cookie" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="exists" />
+    <completion string="forever" />
+    <completion string="get" />
+    <completion string="lifetime" />
+    <completion string="remove" />
+    <completion string="set" />
+  </set>
+  <set name="kirby.static.data" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="decode" />
+    <completion string="encode" />
+    <completion string="handler" />
+    <completion string="read" />
+    <completion string="write" />
+  </set>
+  <set name="kirby.static.dir" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="copy" />
+    <completion string="dirs" />
+    <completion string="exists" />
+    <completion string="files" />
+    <completion string="index" />
+    <completion string="inventory" />
+    <completion string="isEmpty" />
+    <completion string="isReadable" />
+    <completion string="isWritable" />
+    <completion string="link" />
+    <completion string="make" />
+    <completion string="modified" />
+    <completion string="move" />
+    <completion string="niceSize" />
+    <completion string="read" />
+    <completion string="realpath" />
+    <completion string="remove" />
+    <completion string="size" />
+    <completion string="wasModifiedAfter" />
+  </set>
+  <set name="kirby.static.escape" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="attr" />
+    <completion string="css" />
+    <completion string="html" />
+    <completion string="js" />
+    <completion string="url" />
+    <completion string="xml" />
+  </set>
+  <set name="kirby.static.f" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="append" />
+    <completion string="base64" />
+    <completion string="copy" />
+    <completion string="dirname" />
+    <completion string="exists" />
+    <completion string="extension" />
+    <completion string="extensions" />
+    <completion string="extensionToMime" />
+    <completion string="extensionToType" />
+    <completion string="filename" />
+    <completion string="invalidateOpcodeCache" />
+    <completion string="is" />
+    <completion string="isReadable" />
+    <completion string="isWritable" />
+    <completion string="link" />
+    <completion string="load" />
+    <completion string="loadClasses" />
+    <completion string="loadOnce" />
+    <completion string="mime" />
+    <completion string="mimeToExtension" />
+    <completion string="mimeToType" />
+    <completion string="modified" />
+    <completion string="move" />
+    <completion string="name" />
+    <completion string="niceSize" />
+    <completion string="range" />
+    <completion string="read" />
+    <completion string="realpath" />
+    <completion string="relativepath" />
+    <completion string="remove" />
+    <completion string="rename" />
+    <completion string="safeBasename" />
+    <completion string="safeExtension" />
+    <completion string="safeName" />
+    <completion string="similar" />
+    <completion string="size" />
+    <completion string="type" />
+    <completion string="typeToExtensions" />
+    <completion string="unlink" />
+    <completion string="unzip" />
+    <completion string="update" />
+    <completion string="uri" />
+    <completion string="write" />
+  </set>
+  <set name="kirby.static.file" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="create" />
+    <completion string="factory" />
+  </set>
+  <set name="kirby.static.files" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="factory" />
+    <completion string="sortArgs" />
+  </set>
+  <set name="kirby.static.header" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="accepted" />
+    <completion string="contentType" />
+    <completion string="create" />
+    <completion string="created" />
+    <completion string="download" />
+    <completion string="error" />
+    <completion string="forbidden" />
+    <completion string="gone" />
+    <completion string="missing" />
+    <completion string="notfound" />
+    <completion string="panic" />
+    <completion string="redirect" />
+    <completion string="status" />
+    <completion string="success" />
+    <completion string="type" />
+    <completion string="unavailable" />
+  </set>
+  <set name="kirby.static.html" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="a" />
+    <completion string="attr" />
+    <completion string="breaks" />
+    <completion string="create" />
+    <completion string="css" />
+    <completion string="decode" />
+    <completion string="email" />
+    <completion string="encode" />
+    <completion string="entities" />
+    <completion string="figure" />
+    <completion string="gist" />
+    <completion string="iframe" />
+    <completion string="img" />
+    <completion string="isVoid" />
+    <completion string="js" />
+    <completion string="link" />
+    <completion string="parse" />
+    <completion string="rel" />
+    <completion string="simplify" />
+    <completion string="svg" />
+    <completion string="tag" />
+    <completion string="tel" />
+    <completion string="value" />
+    <completion string="video" />
+    <completion string="videoAttr" />
+    <completion string="vimeo" />
+    <completion string="youtube" />
+  </set>
+  <set name="kirby.static.i18n" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="fallbacks" />
+    <completion string="form" />
+    <completion string="formatNumber" />
+    <completion string="locale" />
+    <completion string="template" />
+    <completion string="translate" />
+    <completion string="translateCount" />
+    <completion string="translation" />
+    <completion string="translations" />
+  </set>
+  <set name="kirby.static.kirby" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="destroy" />
+    <completion string="instance" />
+    <completion string="plugin" />
+    <completion string="version" />
+    <completion string="versionHash" />
+  </set>
+  <set name="kirby.static.language" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="create" />
+    <completion string="ensure" />
+    <completion string="loadRules" />
+    <completion string="single" />
+  </set>
+  <set name="kirby.static.languages" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="ensure" />
+    <completion string="load" />
+    <completion string="sortArgs" />
+  </set>
+  <set name="kirby.static.layout" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="factory" />
+  </set>
+  <set name="kirby.static.layouts" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="factory" />
+    <completion string="parse" />
+    <completion string="sortArgs" />
+  </set>
+  <set name="kirby.static.mime" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="fix" />
+    <completion string="fromExtension" />
+    <completion string="fromFileInfo" />
+    <completion string="fromMimeContentType" />
+    <completion string="fromSvg" />
+    <completion string="isAccepted" />
+    <completion string="matches" />
+    <completion string="toExtension" />
+    <completion string="toExtensions" />
+    <completion string="type" />
+    <completion string="types" />
+  </set>
+  <set name="kirby.static.page" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="create" />
+    <completion string="extendModels" />
+    <completion string="factory" />
+    <completion string="model" />
+  </set>
+  <set name="kirby.static.pages" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="factory" />
+    <completion string="sortArgs" />
+  </set>
+  <set name="kirby.static.pagination" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="for" />
+  </set>
+  <set name="kirby.static.query" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="factory" />
+  </set>
+  <set name="kirby.static.str" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="accepted" />
+    <completion string="after" />
+    <completion string="afterStart" />
+    <completion string="ascii" />
+    <completion string="before" />
+    <completion string="beforeEnd" />
+    <completion string="between" />
+    <completion string="camel" />
+    <completion string="camelToKebab" />
+    <completion string="contains" />
+    <completion string="convert" />
+    <completion string="date" />
+    <completion string="encode" />
+    <completion string="encoding" />
+    <completion string="endsWith" />
+    <completion string="esc" />
+    <completion string="excerpt" />
+    <completion string="float" />
+    <completion string="from" />
+    <completion string="increment" />
+    <completion string="kebab" />
+    <completion string="kebabToCamel" />
+    <completion string="label" />
+    <completion string="length" />
+    <completion string="lower" />
+    <completion string="ltrim" />
+    <completion string="match" />
+    <completion string="matchAll" />
+    <completion string="matches" />
+    <completion string="pool" />
+    <completion string="position" />
+    <completion string="query" />
+    <completion string="random" />
+    <completion string="replace" />
+    <completion string="replacements" />
+    <completion string="replaceReplacements" />
+    <completion string="rtrim" />
+    <completion string="safeTemplate" />
+    <completion string="short" />
+    <completion string="similarity" />
+    <completion string="slug" />
+    <completion string="snake" />
+    <completion string="split" />
+    <completion string="startsWith" />
+    <completion string="studly" />
+    <completion string="substr" />
+    <completion string="template" />
+    <completion string="toBytes" />
+    <completion string="toType" />
+    <completion string="trim" />
+    <completion string="ucfirst" />
+    <completion string="ucwords" />
+    <completion string="unhtml" />
+    <completion string="until" />
+    <completion string="upper" />
+    <completion string="uuid" />
+    <completion string="widont" />
+    <completion string="wrap" />
+  </set>
+  <set name="kirby.static.tpl" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="load" />
+  </set>
+  <set name="kirby.static.url" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="build" />
+    <completion string="current" />
+    <completion string="currentDir" />
+    <completion string="editor" />
+    <completion string="fix" />
+    <completion string="hasDangerousScheme" />
+    <completion string="home" />
+    <completion string="index" />
+    <completion string="isAbsolute" />
+    <completion string="last" />
+    <completion string="makeAbsolute" />
+    <completion string="path" />
+    <completion string="query" />
+    <completion string="short" />
+    <completion string="slug" />
+    <completion string="stripFragment" />
+    <completion string="stripPath" />
+    <completion string="stripQuery" />
+    <completion string="to" />
+    <completion string="toObject" />
+    <completion string="toTemplateAsset" />
+  </set>
+  <set name="kirby.static.user" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="create" />
+    <completion string="extendModels" />
+    <completion string="factory" />
+    <completion string="hashPassword" />
+    <completion string="model" />
+    <completion string="nobody" />
+  </set>
+  <set name="kirby.static.users" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="factory" />
+    <completion string="load" />
+    <completion string="sortArgs" />
+  </set>
+  <set name="kirby.static.v" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="errors" />
+    <completion string="input" />
+    <completion string="invalid" />
+    <completion string="message" />
+    <completion string="validators" />
+    <completion string="value" />
+  </set>
+  <set name="kirby.static.xml" symbol="method">
+    <behavior suffix="(?!\()">
+      <append>($[])</append>
+    </behavior>
+    <completion string="attr" />
+    <completion string="create" />
+    <completion string="decode" />
+    <completion string="encode" />
+    <completion string="entities" />
+    <completion string="parse" />
+    <completion string="simplify" />
+    <completion string="tag" />
+    <completion string="value" />
+  </set>
+</completions>
