@@ -3,14 +3,61 @@
 	"name": "Kirby CMS",
 	"organization": "Scott Boms",
 	"description": "Kirby CMS Completions.",
-	"version": "1.0",
-	"categories": ["completions"],
-
+	"version": "1.1.0",
+	"categories": ["completions", "languages"],
+	"license": "MIT",
 	"repository": "https://github.com/scottboms/nova-kirby-cms",
 	"bugs": "https://github.com/scottboms/nova-kirby-cms/issues",
-
+	"main": "main.js",
+	"min_runtime": "10.0",
+	"activationEvents": [
+		"onCommand:com.scottboms.kirby-blueprints.configure",
+		"onCommand:com.scottboms.kirby-blueprints.remove",
+		"onWorkspaceContains:composer.json",
+		"onWorkspaceContains:site/blueprints/**/*.yml",
+		"onWorkspaceContains:site/blueprints/**/*.yaml"
+	],
 	"entitlements": {
 		"process": true,
-		"filesystem": "readonly"
-	}
+		"filesystem": "readwrite"
+	},
+	"commands": {
+		"extensions": [
+			{
+				"command": "com.scottboms.kirby-blueprints.configure",
+				"title": "Configure Blueprint Support"
+			},
+			{
+				"command": "com.scottboms.kirby-blueprints.remove",
+				"title": "Remove Blueprint Support"
+			}
+		]
+	},
+	"configWorkspace": [
+		{
+			"key": "kirby-blueprints.version",
+			"title": "Kirby Version",
+			"description": "Auto detects the installed version from kirby/composer.json, with project Composer files as fallbacks. Choose a version to override detection.",
+			"type": "enum",
+			"values": [
+				["auto", "Auto Detect"],
+				["5", "Kirby 5"],
+				["4", "Kirby 4"]
+			],
+			"default": "auto"
+		},
+		{
+			"key": "kirby-blueprints.root",
+			"title": "Blueprint Directory",
+			"description": "Path to the blueprint directory, relative to the project root.",
+			"type": "string",
+			"default": "site/blueprints"
+		},
+		{
+			"title": "Apply Configuration",
+			"description": "Copies the bundled schema into .nova and updates the YAML schema mapping without replacing other mappings.",
+			"type": "command",
+			"command": "com.scottboms.kirby-blueprints.configure"
+		}
+	]
 }
