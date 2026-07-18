@@ -3,7 +3,7 @@
 	"name": "Kirby CMS",
 	"organization": "Scott Boms",
 	"description": "Kirby CMS Completions.",
-	"version": "1.1.1",
+	"version": "1.1.2",
 	"categories": ["completions", "languages"],
 	"license": "MIT",
 	"repository": "https://github.com/scottboms/nova-kirby-cms",
