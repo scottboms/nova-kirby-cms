@@ -1,3 +1,7 @@
+## Version 1.1.1
+
+Fix broken schema file names
+
 ## Version 1.1.0
 
 - Bundle Kirby 4 and 5 blueprint schemas from Bnomei
