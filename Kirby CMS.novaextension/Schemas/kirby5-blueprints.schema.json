@@ -5766,6 +5766,28 @@
               },
               {
                 "$ref": "#/$defs/sections/stats"
+              },
+              {
+                "$comment": "Kirby Blueprints Nova plugin fallback: unknown section types",
+                "type": "object",
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "not": {
+                      "enum": [
+                        "fields",
+                        "files",
+                        "info",
+                        "pages",
+                        "stats"
+                      ]
+                    }
+                  }
+                },
+                "additionalProperties": true
               }
             ]
           }
@@ -5929,6 +5951,59 @@
         },
         {
           "$ref": "#/$defs/fields/writer"
+        },
+        {
+          "$comment": "Kirby Blueprints Nova plugin fallback: unknown field types",
+          "type": "object",
+          "required": [
+            "type"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "not": {
+                "enum": [
+                  "blocks",
+                  "checkboxes",
+                  "color",
+                  "date",
+                  "email",
+                  "entries",
+                  "files",
+                  "gap",
+                  "group",
+                  "headline",
+                  "hidden",
+                  "info",
+                  "layout",
+                  "line",
+                  "link",
+                  "list",
+                  "multiselect",
+                  "number",
+                  "object",
+                  "pages",
+                  "radio",
+                  "range",
+                  "select",
+                  "slug",
+                  "stats",
+                  "structure",
+                  "tags",
+                  "tel",
+                  "text",
+                  "textarea",
+                  "time",
+                  "toggle",
+                  "toggles",
+                  "url",
+                  "users",
+                  "writer"
+                ]
+              }
+            }
+          },
+          "additionalProperties": true
         }
       ]
     },
@@ -5946,5 +6021,6 @@
         }
       }
     }
-  }
+  },
+  "$comment": "Includes a Kirby Blueprints for Nova overlay that permits unknown plugin field and section types while retaining strict schemas for Kirby core types."
 }

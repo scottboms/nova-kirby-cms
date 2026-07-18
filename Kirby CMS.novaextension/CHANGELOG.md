@@ -1,3 +1,7 @@
+## Version 1.1.2
+
+Allow unknown plugin field and section types without weakening validation for Kirby core types
+
 ## Version 1.1.1
 
 Fix broken schema file names

@@ -4464,6 +4464,57 @@
               },
               {
                 "$ref": "#/$defs/fields/writer"
+              },
+              {
+                "$comment": "Kirby Blueprints Nova plugin fallback: unknown field types",
+                "type": "object",
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "not": {
+                      "enum": [
+                        "blocks",
+                        "checkboxes",
+                        "color",
+                        "date",
+                        "email",
+                        "files",
+                        "gap",
+                        "group",
+                        "headline",
+                        "hidden",
+                        "info",
+                        "layout",
+                        "line",
+                        "link",
+                        "list",
+                        "multiselect",
+                        "number",
+                        "object",
+                        "pages",
+                        "radio",
+                        "range",
+                        "select",
+                        "slug",
+                        "structure",
+                        "tags",
+                        "tel",
+                        "text",
+                        "textarea",
+                        "time",
+                        "toggle",
+                        "toggles",
+                        "url",
+                        "users",
+                        "writer"
+                      ]
+                    }
+                  }
+                },
+                "additionalProperties": true
               }
             ]
           }
@@ -4489,6 +4540,28 @@
               },
               {
                 "$ref": "#/$defs/sections/pages"
+              },
+              {
+                "$comment": "Kirby Blueprints Nova plugin fallback: unknown section types",
+                "type": "object",
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "not": {
+                      "enum": [
+                        "fields",
+                        "files",
+                        "info",
+                        "pages",
+                        "stats"
+                      ]
+                    }
+                  }
+                },
+                "additionalProperties": true
               }
             ]
           }
@@ -4521,5 +4594,6 @@
         }
       }
     }
-  }
+  },
+  "$comment": "Includes a Kirby Blueprints for Nova overlay that permits unknown plugin field and section types while retaining strict schemas for Kirby core types."
 }
