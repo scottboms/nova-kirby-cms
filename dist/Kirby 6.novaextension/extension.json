@@ -1,0 +1,17 @@
+{
+  "identifier": "com.scottboms.kirby-cms",
+  "name": "Kirby CMS 6",
+  "organization": "Scott Boms",
+  "description": "Kirby CMS Completions",
+  "version": "2.0.1",
+  "categories": [
+    "completions"
+  ],
+  "repository": "https://github.com/scottboms/nova-kirby-cms",
+  "bugs": "https://github.com/scottboms/nova-kirby-cms/issues",
+  "main": "main.js",
+  "activationEvents": [
+    "onLanguage:php",
+    "onLanguage:yaml"
+  ]
+}
