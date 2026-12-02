@@ -1,10 +1,8 @@
 {
-	"identifier": "com.scottboms.kirby-cms",
-	"name": "Kirby CMS",
-	"organization": "Scott Boms",
-	"description": "Kirby CMS Completions",
-	"version": "2.0.1",
-	"categories": ["completions"],
-	"repository": "https://github.com/scottboms/nova-kirby-cms",
-	"bugs": "https://github.com/scottboms/nova-kirby-cms/issues"
+  "name": "nova-kirby-cms-build",
+  "private": true,
+  "devDependencies": {
+    "esbuild": "0.27.2",
+    "yaml": "2.9.0"
+  }
 }

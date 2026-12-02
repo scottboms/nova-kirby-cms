@@ -1,6 +1,6 @@
 # Kirby Completions for Nova
 
-Static PHP and YAML completions for Nova, generated from the [Kirby CMS reference](https://getkirby.com/docs/reference). Extension version 2 targets Kirby 6. A separate Kirby 5 bundle preserves the catalog from extension version 1.0.0.
+Static PHP and YAML completions for Nova, generated from the [Kirby CMS reference](https://getkirby.com/docs/reference). Version 2 targets Kirby 6.
 
 ## What's included
 
@@ -8,6 +8,7 @@ Static PHP and YAML completions for Nova, generated from the [Kirby CMS referenc
 - Kirby's bundled icon names after an `icon:` key in YAML blueprints
 - Kirby 6 field types such as `pagelist`, `filelist`, and `buttons` after `type:` keys in YAML. Nova can offer these values in other YAML files as well.
 - Contextual methods for documented variables such as `$page->`, `$site->`, `$file->`, and `$field->`
+- Kirby 6 PHP field suggestions from your project's YAML blueprints
 - Static methods such as `Str::`, `Html::`, `F::`, and `A::`
 - Documented Kirby class names after `new`
 - Support for Nova's PHP syntaxes, including PHP blocks embedded in HTML
@@ -18,6 +19,7 @@ Static PHP and YAML completions for Nova, generated from the [Kirby CMS referenc
 Run the packaging command from the project root.
 
 ```sh
+npm ci
 python3 Tools/package_extensions.py
 ```
 
@@ -34,6 +36,14 @@ In Nova's Extensions Library, use the Installed tab to enable one Kirby completi
 With Kirby 6 enabled, try typing `sta` in PHP and `$page->gua` in a Kirby template. In a YAML blueprint, try `icon: finger`, `type: pag`, and `"type": "file`. With Kirby 5 enabled, try `snippet`, `$page->child`, and `icon: home`. Field-type suggestions from this extension are available in the Kirby 6 bundle.
 
 In Nova, choose **Editor → Show Completions** and press Return to check what the selected suggestion inserts. The bundle initializes when Nova opens a PHP or YAML editor, so allow it to load before the first check.
+
+## Blueprint fields in PHP
+
+Open the Kirby project folder in Nova. In `site/templates/article.php`, `$page->` suggests content fields from `site/blueprints/pages/article.yml`. `$site->` uses `site/blueprints/site.yml` in PHP files throughout the project. The extension also accepts `.yaml` files and picks up saved edits to blueprints and their local YAML mixins.
+
+You can select `image (field)` to insert `$page->content()->get('image')` when an `image` field shares its name with a Kirby method. The normal `image()` method remains available.
+
+The Kirby 6 bundle requests read-only filesystem access to read local YAML. Page field suggestions are tied to the matching template filename. Shared snippets, custom blueprint roots, and blueprints registered in PHP are outside this version's scope.
 
 ## Update from the Kirby reference
 

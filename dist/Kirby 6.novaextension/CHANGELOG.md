@@ -1,7 +1,11 @@
-## Versions 2.0.1
+## Version 2.1.0
 
-- Register completions through Nova's completion assistant API when packaging catalog.
-- Match Nova's embedded PHP syntax in bundle and offer methods immediately after PHP method operators.
+- Complete Kirby 6 page and site field names in PHP from local YAML blueprints, including reused definitions and fields that overlap native methods.
+
+## Version 2.0.1
+
+- Register completions through Nova's completion assistant API when packaging the catalog.
+- Match Nova's embedded PHP syntax in the bundle and offer methods immediately after PHP method operators.
 
 ## Version 2.0.0
 

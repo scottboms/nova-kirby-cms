@@ -1,6 +1,9 @@
 // The packager embeds the data from the XML catalog above this entry point.
 exports.activate = function () {
     const rulesBySyntax = new Map();
+    const blueprintFields = typeof KirbyBlueprints === "undefined"
+        ? null
+        : KirbyBlueprints.createCompletionSource(catalog, nova);
     for (const definition of catalog.providers) {
         const rule = {
             ...definition,
@@ -16,14 +19,39 @@ exports.activate = function () {
     }
 
     for (const [syntax, rules] of rulesBySyntax) {
-        const triggers = rules.map(rule => rule.trigger || "").join("");
+        const projectFields = syntax !== "yaml" ? blueprintFields : null;
+        const triggers = rules.map(rule => rule.trigger || "").join("") + (projectFields ? "-" : "");
         nova.subscriptions.add(nova.assistants.registerCompletionAssistant(syntax, {
             provideCompletionItems(editor, context) {
-                return complete(editor, context, rules);
+                const items = complete(editor, context, rules);
+                if (projectFields && !context.selectors.some(scope => scope.matches("comment") || scope.matches("string"))) {
+                    items.push(...completeBlueprintFields(editor, context, projectFields));
+                }
+                return items;
             },
         }, { triggerChars: new Charset(triggers) }));
     }
 };
+
+function completeBlueprintFields(editor, context, suggest) {
+    const position = context.position;
+    const target = editor.document;
+    const next = target.getTextInRange(new Range(position, Math.min(position + 2, target.length)));
+    const items = [];
+    for (const { name, prefix, useContent, accessor } of suggest(target, context.line)) {
+        if (useContent && next.startsWith("(") && next !== "()") {
+            continue;
+        }
+        const item = new CompletionItem(useContent ? name + " (field)" : name, CompletionItemKind.Method);
+        item.filterText = name;
+        item.detail = useContent ? accessor : "Blueprint field";
+        const end = useContent && next === "()" ? position + 2 : position;
+        item.range = new Range(position - prefix.length, end);
+        item.insertText = !useContent && next.startsWith("(") ? name : accessor;
+        items.push(item);
+    }
+    return items;
+}
 
 function complete(editor, context, rules) {
     const items = [];

@@ -1,6 +1,6 @@
-# Kirby Completions for Nova
+# Kirby 6 Completions for Nova
 
-Static PHP and YAML completions for Nova, generated from the [Kirby CMS reference](https://getkirby.com/docs/reference). Extension version 2 targets Kirby 6. A separate Kirby 5 bundle preserves the catalog from extension version 1.0.0.
+Static PHP and YAML completions for Nova, generated from the [Kirby CMS reference](https://getkirby.com/docs/reference). Version 2 for Kirby 6.
 
 ## What's included
 
@@ -18,10 +18,10 @@ Static PHP and YAML completions for Nova, generated from the [Kirby CMS referenc
 Run the packaging command from the project root.
 
 ```sh
-python3 Tools/package_extensions.py
+python3 tools/package_extensions.py
 ```
 
-This creates `dist/Kirby 6.novaextension` and `dist/Kirby 5.novaextension`. Use `--output-dir` with a fresh directory to build another copy.
+This creates `dist/Kirby 6.novaextension`. Use `--output-dir` with a fresh directory to build another copy.
 
 Enable extension development in Nova, then activate the bundle that matches your project. For example, to load Kirby 6 locally:
 
@@ -29,7 +29,7 @@ Enable extension development in Nova, then activate the bundle that matches your
 nova extension activate "dist/Kirby 6.novaextension"
 ```
 
-In Nova's Extensions Library, use the Installed tab to enable one Kirby completion bundle at a time. Deactivate a development bundle from the Extensions menu before testing the other one.
+In Nova's Extensions Library, use the Installed tab to enable the Kirby completion bundle.
 
 With Kirby 6 enabled, try typing `sta` in PHP and `$page->gua` in a Kirby template. In a YAML blueprint, try `icon: finger`, `type: pag`, and `"type": "file`. With Kirby 5 enabled, try `snippet`, `$page->child`, and `icon: home`. Field-type suggestions from this extension are available in the Kirby 6 bundle.
 
@@ -40,13 +40,13 @@ In Nova, choose **Editor → Show Completions** and press Return to check what t
 Generator uses Python's standard library:
 
 ```sh
-python3 Tools/generate_completions.py
+python3 tools/generate_completions.py
 ```
 
 For offline generation, save source pages and pass them to the script:
 
 ```sh
-python3 Tools/generate_completions.py \
+python3 tools/generate_completions.py \
   --reference-input reference.html \
   --objects-input objects.html \
   --fields-input fields.html

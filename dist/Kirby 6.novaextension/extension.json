@@ -1,9 +1,9 @@
 {
   "identifier": "com.scottboms.kirby-cms",
-  "name": "Kirby CMS 6",
+  "name": "Kirby CMS",
   "organization": "Scott Boms",
   "description": "Kirby CMS Completions",
-  "version": "2.0.1",
+  "version": "2.1.0",
   "categories": [
     "completions"
   ],
@@ -13,5 +13,8 @@
   "activationEvents": [
     "onLanguage:php",
     "onLanguage:yaml"
-  ]
+  ],
+  "entitlements": {
+    "filesystem": "readonly"
+  }
 }
